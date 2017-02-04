@@ -1,8 +1,10 @@
 The rpi has a somewhat complicated boot sequence that depends on some closed-source binary blobs from Broadcom.  These are what we're referring to by *firmware*.  The Raspberry Pi Foundation maintains a repository on GitHub for these files.
 
-For this procedure we'll be downloading ALL the firmware, but only utilizing just enough to get U-Boot running.
+The boot process begins with the GPU in control, loading the 1st stage bootloader from ROM. The 1st stage bootloader  reads the SD card, loads the 2nd stage booloader *bootcode.bin* into the L2 cache, and runs it.  The 2nd stage bootloader reads *start.elf*, which in turn reads *config.txt* and loads (by default) *kernel.img*.  (or *kernel7.img* for the rpi 3)
 
-Start by cloning the repository:
+For this procedure we'll be downloading ALL the firmware, but only utilizing just enough to get a 3rd stage bootloader, *U-Boot*, running.  We'll also be using *config.txt* to change the name of the file that *start.elf* will load, substituting the 3rd stage bootloader, *u-boot.bin* for *kernel.img*
+
+Start by cloning the firmware repository:
 
     git clone https://github.com/raspberrypi/firmware
 
