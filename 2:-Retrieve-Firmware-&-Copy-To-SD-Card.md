@@ -10,4 +10,15 @@ If it's not still mounted, install the SD card prepared in step 1: of this guide
 
     cp firmware/boot/{start.elf,bootcode.bin} /media/evan/boot
 
+It may be necessary to preface the command with *sudo* on other systems:
 
+    sudo cp firmware/boot/{start.elf,bootcode.bin} /media/evan/boot
+
+With those files installed, it's time to add a very minimal config.txt:
+
+    cat > /media/evan/boot/config.txt << EOF
+    kernel=u-boot.bin
+    enable_uart=1
+    EOF
+
+The *kernel=u-boot.bin* line tells the bootloader what file to load, and *enable_uart=1* enables the UART for the serial console that will be used to talk to U-Boot.
