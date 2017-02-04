@@ -8,7 +8,7 @@ Start by cloning the repository:
 
 If it's not still mounted, install the SD card prepared in step 1: of this guide.  On Ubuntu 16.04, the system auto mounts the device as /media/*user*/boot (if you assigned the recommended partition volume name).  For example, in my case I end up with /media/evan/boot .
 
-    cp firmware/boot/{start.elf,bootcode.bin} /media/evan/boot
+    cp firmware/boot/{bootcode.bin,start.elf} /media/evan/boot
 
 It may be necessary to preface the command with *sudo* on other systems:
 
