@@ -12,11 +12,11 @@ which leads to the opening menu of cfdisk:
 
 ![cfdisk1.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk1.png)
 
-Pressing **Return** activates the "New" command, where you can specify the size of the new partition:
+Pressing **Return** activates the *New* command, where you can specify the size of the new partition:
 
 ![cfdisk2.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk2.png)
 
-I chose 16M (M means megabytes), and pressed **Return**:
+I chose 16M (M means megabytes), and pressed **Enter (or Return)**:
 
 ![cfdisk3.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk3.png)
 
@@ -32,7 +32,7 @@ Use the up/down arrow keys to scroll to the *W95 FAT32 (LBA)* :
 
 ![cfdisk6.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk6.png)
 
-Press **Return** to select:
+Press **Enter** to select:
 
 ![cfdisk7.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk7.png)
 
@@ -40,11 +40,11 @@ It is now time to write the partition to the device, and *cfdisk* won't let you 
 
 ![cfdisk8.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk8.png)
 
-Pressing **Return** takes you to a confirmation dialog:
+Pressing **Enter** takes you to a confirmation dialog:
 
 ![cfdisk9.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk9.png)
 
-You must type *yes*, then press **Return** to actually write the partidion to the device:
+You must type *yes*, then press **Enter** to actually write the partidion to the device:
 
 ![cfdisk10.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk10.png)
 
