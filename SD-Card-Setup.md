@@ -1,0 +1,1 @@
+To prepare an SD card, either a standard size or a microSD, an SD->USB reader is quite handy.
