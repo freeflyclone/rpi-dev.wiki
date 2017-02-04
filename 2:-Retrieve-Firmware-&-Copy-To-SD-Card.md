@@ -22,3 +22,5 @@ With those files installed, it's time to add a very minimal config.txt:
     EOF
 
 The *kernel=u-boot.bin* line tells the bootloader what file to load, and *enable_uart=1* enables the UART for the serial console that will be used to talk to U-Boot.
+
+We're now poised to install U-Boot as the 3rd stage boot loader.  See step 3: for details.
