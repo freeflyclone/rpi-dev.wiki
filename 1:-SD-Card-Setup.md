@@ -56,5 +56,5 @@ will initialize the file system to FAT32, which the firmware bootloader in the r
 
     sudo fatlabel /dev/sdf1 boot
 
-Congratulations if you've made it this far.  You now have an SD card that the rpi can boot.
+Congratulations if you've made it this far.  You now have an SD card that the rpi can boot from.  But we still need to load the actual boot files.  That's the next step in this guide.
 
