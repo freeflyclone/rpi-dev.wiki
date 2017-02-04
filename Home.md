@@ -3,4 +3,4 @@
 Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard after all. This is a guide to getting set up, starting from scratch.  Topics covered are presented sequentially, in the suggested order of completion.
 
 * [[SD Card Setup|SD Card Setup]] - Use linux commands to prepare the rpi boot media.
-* [[Copy Files to SD Card|Copy Files to SD Card]] - Put the correct files in place for the rpi boot ROM.
+* [[Retrieve Firmware & Copy To SD Card|Retrieve Firmware & Copy To SD Card]] - Put the correct files in place for the rpi boot ROM.
