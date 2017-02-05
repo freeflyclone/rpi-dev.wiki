@@ -3,7 +3,7 @@
 * [[Linux Host|Linux Host]]
 
 ### Phase One - U-Boot Install
-* [[1: SD Card Setup|1: SD Card Setup]]
-* [[2: Retrieve Firmware & Copy To SD Card|2: Retrieve Firmware & Copy To SD Card]]
-* [[3: Retrieve, Build and Install U-Boot|3: Retrieve, Build and Install U-Boot]]
-* [[4: Verify & Test|4: Verify & Test]]
+* [[SD Card Setup|SD Card Setup]]
+* [[Retrieve Firmware & Copy To SD Card|Retrieve Firmware & Copy To SD Card]]
+* [[Retrieve, Build and Install U-Boot|Retrieve, Build and Install U-Boot]]
+* [[Verify & Test|Verify & Test]]
