@@ -2,3 +2,14 @@
 
 You can clone the source repository from the original, or for convenience I've already cloned it [here](https://github.com/freeflyclone/u-boot.git)
 
+Or you can copy & paste the following:
+
+    git clone https://github.com/freeflyclone/u-boot.git
+
+With that done, cd into the newly created u-boot directory and execute:
+
+    CROSS_COMPILE=arm-linux-gnueabihf make rpi_3_32b_defconfig
+    CROSS_COMPILE=arm-linux-gnueabihf make -j8
+
+You may want to change (or simply remove) the -j8 option for the second command.
+
