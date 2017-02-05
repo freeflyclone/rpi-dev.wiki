@@ -8,3 +8,9 @@ Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard
 * [[Retrieve Firmware & Copy To SD Card|Retrieve Firmware & Copy To SD Card]] - Put the correct files in place for the rpi boot ROM.
 * [[Retrieve, Build and Install U-Boot|Retrieve, Build and Install U-Boot]] - Get U-Boot source, compile it and copy to the SD card.
 * [[Verify & Test|Verify & Test]] - Check the SD *boot* partition, connect a TTL serial cable, and boot into U-Boot.
+
+### Phase Two: - Host Setup
+
+*[[Build Machine|Build Machine]] - Install packages for cross compiling
+*[[Tftp Server|Tftp Server]] - Install & configure tftpboot server
+*[[NFS Server|NFS Server]] - Install NFS Server for networked filesystem support
