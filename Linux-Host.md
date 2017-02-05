@@ -18,5 +18,5 @@ I run XFCE4 for my desktop environment.  It's nice and simple, I've been using i
 
 I try to keep the list of tools I need to an absolute minimum, but these days it's getting harder to keep it simple.  Doing embedded systems development in the modern era requires knowledge of a wide variety of architectures.  Using Linux is the only way to keep it sane.
 
-* #### Compilers
-* #### IDE's
+* Compilers
+* IDE's
