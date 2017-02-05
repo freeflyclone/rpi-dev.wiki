@@ -1,3 +1,3 @@
-## Custom Sidebar
+## RPI Development Setup
 
 ### Phase One - U-Boot Install
