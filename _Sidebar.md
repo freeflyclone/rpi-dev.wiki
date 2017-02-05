@@ -1,5 +1,6 @@
 ## [[RPI Development Setup|Home]]
 ### Prerequisites
+* [[Linux Host|Linux Host]]
 ### Phase One - U-Boot Install
 * [[1: SD Card Setup|1: SD Card Setup]]
 * [[2: Retrieve Firmware & Copy To SD Card|2: Retrieve Firmware & Copy To SD Card]]
