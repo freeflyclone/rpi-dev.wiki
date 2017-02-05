@@ -27,7 +27,7 @@ With those files installed, it's time to add a very minimal config.txt:
 
 ### /mnt alternative
 
-    sudo mount /dev/sdf1 /mnt
+    sudo mount /dev/sdf1 /mnt ;# be sure to specify *your* device
     sudo cp firmware/boot/{start.elf,bootcode.bin} /mnt
     cat << EOF | sudo tee /mnt/config.txt
     kernel=u-boot.bin
