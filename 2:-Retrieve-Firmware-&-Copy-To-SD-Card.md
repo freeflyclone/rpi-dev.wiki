@@ -8,17 +8,28 @@ Start by cloning the firmware repository:
 
     git clone https://github.com/raspberrypi/firmware
 
-If it's not still mounted, install the SD card prepared in step 1: of this guide.  On Ubuntu 16.04, the system auto mounts the device as /media/*user*/boot (if you assigned the recommended partition volume name).  For example, in my case I end up with /media/evan/boot .
+If it's not still mounted, install the SD card prepared in step 1: of this guide.  On Ubuntu 16.04, the XFCE file manager (Thunar) auto mounts the device as /media/$USER/boot (if you assigned the recommended partition volume name), when you click on the volume label in Thunar.
 
-    cp firmware/boot/{bootcode.bin,start.elf} /media/evan/boot
+### XFCE/Thunar auto mount instructions
+
+    cp firmware/boot/{bootcode.bin,start.elf} /media/$USER/boot
 
 It may be necessary to preface the command with *sudo* on other systems:
 
-    sudo cp firmware/boot/{start.elf,bootcode.bin} /media/evan/boot
+    sudo cp firmware/boot/{start.elf,bootcode.bin} /media/$USER/boot
 
 With those files installed, it's time to add a very minimal config.txt:
 
     cat > /media/evan/boot/config.txt << EOF
+    kernel=u-boot.bin
+    enable_uart=1
+    EOF
+
+### /mnt alternative
+
+    sudo mount /dev/sdf1 /mnt
+    sudo cp firmware/boot/{start.elf,bootcode.bin} /mnt
+    sudo cat > /mnt/config.txt << EOF
     kernel=u-boot.bin
     enable_uart=1
     EOF
