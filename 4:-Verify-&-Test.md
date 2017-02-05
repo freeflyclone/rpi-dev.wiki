@@ -56,6 +56,9 @@ It's moment of truth time.  With everything connected, and minicom running, powe
     Hit any key to stop autoboot:  0 
     U-Boot>   
 
+You'll need to press a key in quickly to prevent U-Boot from beginning it's auto boot sequence.
+
+If you see the above, congratulations!  You're on your way to genuine embedded linux, RTOS and/or bare metal programming on the Raspberry Pi.
 
 
 
