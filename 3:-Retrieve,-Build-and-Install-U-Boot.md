@@ -6,10 +6,11 @@ Or you can copy & paste the following:
 
     git clone https://github.com/freeflyclone/u-boot.git
 
-With that done, cd into the newly created u-boot directory and execute:
+With that done, cd into the newly created u-boot directory and build:
 
+    cd u-boot
     CROSS_COMPILE=arm-linux-gnueabihf- make rpi_3_32b_defconfig
     CROSS_COMPILE=arm-linux-gnueabihf- make -j8
 
-You may want to change (or simply remove) the -j8 option for the second command.
+You may want to change (or simply remove) the -j8 option for the second command, depending on your host machine.  After a relatively brief build, you should find
 
