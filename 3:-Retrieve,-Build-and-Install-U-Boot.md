@@ -24,4 +24,5 @@ You may want to change (or simply remove) the -j8 option for the second command,
 
     sudo mount /dev/sdf1 /mnt
     sudo cp u-boot.bin /mnt
+    sudo umount /mnt
 
