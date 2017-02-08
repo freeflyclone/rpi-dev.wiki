@@ -1,5 +1,6 @@
 ## [[RPI Development Setup|Home]]
 ### Prerequisites
+* [[Assumptions|Assumptions]]
 * [[Linux Host|Linux Host]]
 
 ### Phase One - U-Boot Install
