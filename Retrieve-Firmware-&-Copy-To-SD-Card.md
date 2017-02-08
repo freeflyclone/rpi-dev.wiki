@@ -8,7 +8,7 @@ Start by cloning the firmware repository:
 
     git clone https://github.com/raspberrypi/firmware
 
-If it's not still mounted, install the SD card prepared in step 1: of this guide.  On Ubuntu 16.04, the XFCE file manager (Thunar) auto mounts the device as /media/$USER/boot (if you assigned the recommended partition volume name), when you click on the volume label in Thunar.
+If it's not still mounted, install the SD card prepared in the [[SD Card Setup|SD Card Setup]] section of this guide.  On Ubuntu 16.04, the XFCE file manager (Thunar) auto mounts the device as /media/$USER/boot (if you assigned the recommended partition volume name), when you click on the volume label in Thunar.
 
 ### XFCE/Thunar auto mount instructions
 
