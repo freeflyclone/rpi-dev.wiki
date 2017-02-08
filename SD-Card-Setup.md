@@ -48,7 +48,7 @@ You must type *yes*, then press **Enter** to actually write the partidion to the
 
 ![cfdisk10.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/cfdisk10.png)
 
-Your SD card has now been partitioned!  The next step is to initialize the file system on the partition:
+Press **Enter** to quit *cfdisk*.  Your SD card has now been partitioned!  The next step is to initialize the file system on the partition:
 
     sudo mkfs.vfat /dev/sdf1
 
