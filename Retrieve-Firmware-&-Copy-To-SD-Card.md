@@ -1,4 +1,4 @@
-The rpi has a somewhat complicated boot sequence that depends on some closed-source binary blobs from Broadcom.  These are what we're referring to by *firmware*.  The Raspberry Pi Foundation maintains a repository on GitHub for these files.
+The rpi has a somewhat complicated boot sequence that depends on some closed-source binary blobs from Broadcom.  These are what I'm referring to as *firmware*.  The Raspberry Pi Foundation maintains a repository on GitHub for these files.
 
 The boot process begins with the GPU in control, loading the 1st stage bootloader from ROM. The 1st stage bootloader  reads the SD card, loads the 2nd stage booloader *bootcode.bin* into the L2 cache, and runs it.  The 2nd stage bootloader reads *start.elf*, which in turn reads *config.txt* and loads (by default) *kernel.img*.  (or *kernel7.img* for the rpi 3)
 
