@@ -1,1 +1,12 @@
-Build Machine
+### Host Selection
+My development machine is a 4Ghz Core i7, with 32GB of RAM, 256GB of SSD and Ubuntu 16.04. It's a DIY machine, chosen to be the fastest possible for the lowest cost. The SSD really makes a difference, probably the most important single upgrade one can choose.  Ubuntu 16.04 is the Linux distro of choice, mostly because it uses GCC 5.4.  GCC 5 supports Unicode fully, and that was deemed important.
+
+### Prerequisites
+
+Ubuntu 16.04 comes well equipped as a cross-compiling host.  There are a few additional packages that need to be installed:
+
+    sudo apt install minicom g++-arm-linux-gnueabihf xinetd tftpd tftp nfs-kernel-server device-tree-compiler
+     
+Depending on your particular 16.04 installation, some of these may already exist.
+
+
