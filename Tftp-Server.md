@@ -1,5 +1,9 @@
 ### Server Setup - tftp server
 
+Ensure you have the necessary packages installed to run *tftpd*:
+
+    sudo apt-get install xinetd tftpd tftp
+
 Execute the following to install a service for *tftpd* in the xinetd configuration:
 
     sudo tee /etc/xinetd.d/tftp > /dev/null << EOF
