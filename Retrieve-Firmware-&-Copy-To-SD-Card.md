@@ -20,7 +20,7 @@ It may be necessary to preface the command with *sudo* on other systems:
 
 With those files installed, it's time to add a very minimal config.txt:
 
-    cat > /media/evan/boot/config.txt << EOF
+    cat > /media/$USER/boot/config.txt << EOF
     kernel=u-boot.bin
     enable_uart=1
     EOF
