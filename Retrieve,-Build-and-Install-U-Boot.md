@@ -31,7 +31,7 @@ Enable *Support Flattened Image Tree* by pressing **space** bar:
 
 ![6-46.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/6-46.png)
 
-With the additional menu items now present, use the down arrow key to hightlight the *Show verbose messages when FIT images fail* entry and press **space** bar:
+With the additional menu items now present, use the down arrow key to highlight the *Show verbose messages when FIT images fail* entry and press **space** bar:
 
 ![7-08.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-08.png)
 
