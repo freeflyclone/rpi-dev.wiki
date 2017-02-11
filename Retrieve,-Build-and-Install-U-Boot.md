@@ -39,8 +39,11 @@ Use the right arrow key to select *Exit* on the bottom menu and press **Enter**:
 
 ![7-25.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-25.png)
 
+Use the right arrow again to select *Exit* again on the bottom menu and press **Enter**:
 
 ![7-57.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-57.png)
+
+
 ![8-32.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/8-32.png)
 
 
