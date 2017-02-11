@@ -9,7 +9,13 @@ Or you can copy & paste the following:
 With that done, cd into the newly created u-boot directory and generate a default configuration:
 
     cd u-boot
+
+We'll want the new U-Boot Flattened Image Tree (*FIT*) support, which is not part of the rpi defconfig file, so let's add it:
+
     echo CONFIG_FIT=y >> configs/rpi_3_32b_defconfig
+
+Note that the above only needs to be done once.  
+
     CROSS_COMPILE=arm-linux-gnueabihf- make rpi_3_32b_defconfig
     CROSS_COMPILE=arm-linux-gnueabihf- make -j8
 
