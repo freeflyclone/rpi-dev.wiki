@@ -13,3 +13,4 @@
 * [[Build Machine|Build Machine]]
 * [[Tftp Server|Tftp Server]]
 * [[NFS Server|NFS Server]]
+* [[DHCP Server|DHCP Server]]
