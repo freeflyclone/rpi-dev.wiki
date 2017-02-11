@@ -6,7 +6,7 @@ Or you can copy & paste the following:
 
     git clone https://github.com/freeflyclone/u-boot.git
 
-With that done, cd into the newly created u-boot directory and build:
+With that done, cd into the newly created u-boot directory and generate a default configuration:
 
     cd u-boot
     CROSS_COMPILE=arm-linux-gnueabihf- make rpi_3_32b_defconfig
