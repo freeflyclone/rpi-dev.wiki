@@ -43,11 +43,13 @@ Use the right arrow again to select *Exit* again on the bottom menu and press **
 
 ![7-57.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-57.png)
 
+When the confirmation dialog appears:
 
 ![8-32.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/8-32.png)
 
+Highlight *Yes* with the arrow keys (if necessary) and press **Enter**.
 
-
+U-Boot is now configured to support FIT images on the target.  This will be handy as we progress toward embedded Linux for the rpi.  Now that it's configured, it's time to build U-Boot.
 
     CROSS_COMPILE=arm-linux-gnueabihf- make -j8
 
