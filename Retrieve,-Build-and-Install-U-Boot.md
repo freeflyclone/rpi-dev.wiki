@@ -18,11 +18,28 @@ The above command creates a *.config* file with default settings for the rpi 3. 
 and interactively configure U-Boot for FIT image files.  When you run the above command, you should see something similiar to the following... (if you've ever configured a Linux kernel, this should look familiar)
 
 ![3-57.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/3-57.png)
+
+Use the down arrow key and highlight the *Boot images --->* line:
+
 ![4-56.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/4-56.png)
+
+Press **Enter**:
+
 ![6-10.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/6-10.png)
+
+Enable *Support Flattened Image Tree* by pressing **space** bar:
+
 ![6-46.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/6-46.png)
+
+With the additional menu items now present, use the down arrow key to hightlight the *Show verbose messages when FIT images fail* entry and press **space** bar:
+
 ![7-08.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-08.png)
+
+Use the right arrow key to select *Exit* on the bottom menu and press **Enter**:
+
 ![7-25.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-25.png)
+
+
 ![7-57.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/7-57.png)
 ![8-32.png](https://github.com/freeflyclone/rpi-dev/blob/master/doc/8-32.png)
 
