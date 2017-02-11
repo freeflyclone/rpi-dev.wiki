@@ -16,7 +16,7 @@ We'll want the new U-Boot Flattened Image Tree (*FIT*) support, which is not par
 
 Note that the above only needs to be done once.  If you see a warning similar to:
 
-    *arch/../configs/rpi_3_32b_defconfig:28:warning: override: reassigning to symbol FIT*
+    arch/../configs/rpi_3_32b_defconfig:28:warning: override: reassigning to symbol FIT
 
 it means that there is more than one occurence of *CONFIG_FIT=y* in the configs/rpi_3_32b_defconfig file.  It's a warning so you can ignore it, or fix it by editing the file.  Whatever the final value of *CONFIG_FIT* is will be the value that U-Boot builds with.  On with configuration and building:
 
