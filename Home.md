@@ -16,5 +16,5 @@ Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard
 * [[NFS Server|NFS Server]] - Install NFS Server for networked filesystem support
 
 ### Phase Three: - Inital Target Setup
-* [[Busybox|Busybox]] - Build and install Busybox for the target
+* [[BusyBox|BusyBox]] - Build and install BusyBox for the target
 * [[Initial Ramdisk|Initial Ramdisk]] - Create a minimal root filesystem for Busybox
