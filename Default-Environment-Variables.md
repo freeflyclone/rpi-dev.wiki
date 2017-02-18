@@ -1,5 +1,5 @@
 Throughout this guide, some common directories and commands will be referred to via shell environment variables.  The idea is that if you have the same environment variables defined, you'll be able to copy & paste all of the commands found in this guide for your particular setup.  I'm keeping those to a minimum to avoid confusion, however a methodical approach yields repeatable results, and that should always be a goal.  I'm assuming Bash as the login shell throughout this guide.
 
-    tee -a $HOME/.bashrc << ! EOF
+    tee -a $HOME/.bashrc << EOF
     export RPDD=$HOME/src/rpi/dev
     EOF
