@@ -14,3 +14,6 @@ Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard
 * [[Build Machine|Build Machine]] - Install packages for cross compiling
 * [[TFTP Server|TFTP Server]] - Install & configure TFTP server to supply bootable files
 * [[NFS Server|NFS Server]] - Install NFS Server for networked filesystem support
+
+### Phase Three: - Inital Target Setup
+* [[Busybox|Busybox]] - Build and install Busybox for the target
