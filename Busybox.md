@@ -1,5 +1,4 @@
-This will be a cross compiling session, so execute the following 
-(see the ###Scripts### section of [[Build Machine|Build Machine]] for reference)
+This will be a cross compiling session.  See the ### Scripts section of [[Build Machine|Build Machine]] for reference, and execute the following:
 
     source cross
 
