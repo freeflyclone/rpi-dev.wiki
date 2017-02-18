@@ -21,7 +21,7 @@ This will configure busybox for dynamic linking with GLIBC.  We want static link
 
     make menuconfig
 
-and under the *Busybox Settings ---> --- Build Options* enable *Build BusyBox as a static binary (no shared libs)*
+and under the *Busybox Settings ---> --- Build Options* enable *Build BusyBox as a static binary (no shared libs)*  Exit menuconfig, choosing *Yes* at the confirmation dialog to save the setting.
 
 ###Build
 
