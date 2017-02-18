@@ -1,1 +1,5 @@
-Download, configure, build.
+###Download
+
+###Configure
+
+###Build
