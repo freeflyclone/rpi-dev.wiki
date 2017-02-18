@@ -17,4 +17,10 @@ You may choose a different version in the above command if you want to. The comm
     cd busybox-1.26.2
     make defconfig
 
+This will configure busybox for dynamic linking with GLIBC.  We want static linking to eliminate all external shared libraries.  To do that run:
+
+    make menuconfig
+
+and under the *Busybox Settings ---> --- Build Options* enable *Build BusyBox as a static binary (no shared libs)*
+
 ###Build
