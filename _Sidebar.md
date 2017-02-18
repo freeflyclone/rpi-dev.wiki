@@ -16,5 +16,5 @@
 * [[NFS Server|NFS Server]]
 
 ### Phase Three - Initial Target Setup
-* [[Busybox|Busybox]]
+* [[Busybox|BusyBox]]
 * [[Initial Ramdisk|Initial Ramdisk]]
