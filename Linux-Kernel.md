@@ -10,6 +10,6 @@ as your first step.
     git clone --depth 1 -b v4.10-rc8 \
     git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git \
     kernel
-    make 
+    make install
 
-This will build the *zImage* file and copy it to the $PRDD/linux folder.
+This will build the *zImage* file, and install the necessary target files in /tftpboot.  You should now be ready to try and boot your system.
