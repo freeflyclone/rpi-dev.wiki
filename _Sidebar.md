@@ -18,3 +18,4 @@
 ### Phase Three - Initial Target Setup
 * [[BusyBox|Busybox]]
 * [[Initial Ramdisk|Initial Ramdisk]]
+* [[Linux Kernel|Linux Kernel]]
