@@ -35,7 +35,7 @@ Change the -j12 to whatever number makes sense for your machine.  (Maybe just el
 
 and you should see:
 
-    *busybox: ELF 32-bit LSB executable, ARM, EABI5 version 1 (GNU/Linux), statically linked, for GNU/Linux 3.2.0, BuildID[sha1]=5fe0820e07ef11dc578da8a633bd0fa1dcacb511, stripped*
+*busybox: ELF 32-bit LSB executable, ARM, EABI5 version 1 (GNU/Linux), statically linked, for GNU/Linux 3.2.0, BuildID[sha1]=5fe0820e07ef11dc578da8a633bd0fa1dcacb511, stripped*
 
 Finally, copy that executable to the initramfs folder with:
 
