@@ -12,7 +12,7 @@ You may choose a different version in the above command if you want to. The comm
 
 ###Configure
 
-    cp $RPDD/linux
+    cd $RPDD/linux
     tar xf $HOME/Downloads/busybox-1.26.2.tar.bz2
     cd busybox-1.26.2
     make defconfig
