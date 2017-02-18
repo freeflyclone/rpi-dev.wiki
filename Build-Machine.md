@@ -13,8 +13,13 @@ Depending on your particular 16.04 installation, some of these may already exist
 
 ### Scripts
 
-A few scripts will ease the task of cross compiling.  Regardless of where you choose to place them have these scripts available in your PATH environment variable.
+A few scripts will ease the task of cross compiling.  Regardless of where you choose to place them have these scripts available in your PATH environment variable. I typically choose $HOME/bin for such things.
 
-
-
+    tee $HOME/bin/cross > /dev/null << EOF
+    #!/bin/bash
+    # execute this with "source cross" 
+    export CROSS_COMPILE=arm-linux-gnueabihf-
+    export ARCH=arm
+    export KERNEL=kernel7
+    EOF
 
