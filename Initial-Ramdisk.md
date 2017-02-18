@@ -2,5 +2,5 @@
 
 ### Build
 
-#### U-Boot Image
+### U-Boot Image
 
