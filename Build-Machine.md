@@ -11,4 +11,10 @@ Ubuntu 16.04 comes well equipped as a cross-compiling host.  There are a few add
      
 Depending on your particular 16.04 installation, some of these may already exist.
 
+### Scripts
+
+A few scripts will ease the task of cross compiling.  Regardless of where you choose to place them have these scripts available in your PATH environment variable.
+
+
+
 
