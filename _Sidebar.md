@@ -2,6 +2,7 @@
 ### Prerequisites
 * [[Assumptions|Assumptions]]
 * [[Linux Host|Linux Host]]
+* [[Default Environment Variables|Default Environment Variables]]
 
 ### Phase One - U-Boot Install
 * [[SD Card Setup|SD Card Setup]]
