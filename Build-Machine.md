@@ -15,6 +15,8 @@ Depending on your particular 16.04 installation, some of these may already exist
 
 A few scripts will ease the task of cross compiling.  Regardless of where you choose to place them have these scripts available in your PATH environment variable. I typically choose $HOME/bin for such things.
 
+Previous sections used *CROSS_COMPILE=arm-linux-gnueabihf-* and *ARCH=arm* on *make* command lines.  To avoid all that extra typing, a shell script can export those for you.  Execute this once for each terminal you intend to do cross compiling activities from:
+ 
     tee $HOME/bin/cross > /dev/null << EOF
     #!/bin/bash
     # execute this with "source cross" 
