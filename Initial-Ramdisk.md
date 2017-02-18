@@ -2,7 +2,7 @@ A Linux system requires a root file system to be useful.  It doesn't have to be 
 
 ### Build
 
-    cd $RPDD/initramfs
+    cd $RPDD/linux/initramfs
     ./mkrootfs
 
 If all goes well, you'll find *uInitrd* in the current directory.  This is a U-Boot RAMDisk image, adn you can confirm this with:
