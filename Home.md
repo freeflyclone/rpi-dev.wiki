@@ -19,3 +19,6 @@ Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard
 * [[BusyBox|Busybox]] - Build and install BusyBox for the target.
 * [[Initial Ramdisk|Initial Ramdisk]] - Create a minimal root filesystem for Busybox.
 * [[Linux Kernel|Linux Kernel]] - Install the Linux kernel source code and build the kernel.
+
+### Notes, Work In Progress, Etc
+* [[Kernel Module Support|Kernel Module Support]]
