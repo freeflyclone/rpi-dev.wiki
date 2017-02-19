@@ -1,0 +1,1 @@
+The default build for BusyBox provides kernel module support, however kernel modules must be configured in the kernel. Use *menuconfig* to enable it. It's on the first page of *menuconfig*.  For *bcm2835_defconfig*, no modules are enabed by default.
