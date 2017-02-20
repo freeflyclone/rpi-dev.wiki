@@ -7,3 +7,5 @@ Then:
     make -j12 zImage dtbs modules
 
 You should end up with 2 .ko modules, *drivers/spi/spi-bcm2835.ko* and *drivers/spi/spi-bcm2835aux.ko*.
+
+Modules initialization: the busybox way of loading modules is "do it yourself" in a startup script.  /etc/init.d contains startup scripts that are executed in numerical (sorted) order: *SNNxxxx* where *S* says it's a startup script, *NN* gives the order, and *xxx* is a name to help you remember what the script is for.
