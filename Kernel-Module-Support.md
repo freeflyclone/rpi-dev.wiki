@@ -14,3 +14,4 @@ Modules initialization: the busybox way of loading modules is "do it yourself" i
 
 Processing .dts files with #include requires the C preprocessor!
 
+The default entries in *kernel/arch/arm/boot/dts/bcm283x.dtsi* have a *status = "disabled";* entry.  Changing that to *status = "okay";*  made the entries show up in /sys/devices/platform/soc/3f*.spi.  Hurray!
