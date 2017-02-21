@@ -15,3 +15,5 @@ Modules initialization: the busybox way of loading modules is "do it yourself" i
 Processing .dts files with #include requires the C preprocessor!
 
 The default entries in *kernel/arch/arm/boot/dts/bcm283x.dtsi* have a *status = "disabled";* entry.  Changing that to *status = "okay";*  made the entries show up in /sys/devices/platform/soc/3f*.spi.  Hurray!
+
+Rpi "config.txt" allows for loading of DT overlays.  I suspect that U-boot breaks that entirely, so I'll have to figure out something else.  Which for now is to just enable as in the above paragraph.
