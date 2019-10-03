@@ -1,0 +1,1 @@
+Todo: document what U-Boot looks like when booted.
