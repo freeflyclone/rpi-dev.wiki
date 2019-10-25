@@ -8,9 +8,9 @@ Or you can copy & paste the following:
 
 With that done, cd into the newly created u-boot directory, generate a default configuration, and build it:
 
-    cd u-boot
-    CROSS_COMPILE=arm-linux-gnueabihf- make rpi_3_32b_defconfig
-    CROSS_COMPILE=arm-linux-gnueabihf- make -j8
+`cd u-boot`
+`CROSS_COMPILE=arm-linux-gnueabihf- make rpi_3_32b_defconfig`
+`CROSS_COMPILE=arm-linux-gnueabihf- make -j8`
 
 You may want to change (or simply remove) the -j8 option for the second command, depending on your host machine.  After a relatively brief build, you should find **u-boot.bin**.  Assuming that's the case then copy the *u-boot.bin* to the SD card from the previous steps:
 
