@@ -5,4 +5,4 @@ Throughout this guide, some common directories and commands will be referred to 
     EOF
     source $HOME/.bashrc
 
-Copy and paste the above command in a terminal window to add the above to your environment variables.
+Copy and paste the above commands in a terminal window to add the above to your environment variables.
