@@ -10,7 +10,7 @@ I have configured a triple-boot setup on separate SSD drives, so switching opera
 
 ### Linux Distribution
 
-There are obviously many to choose from.  This guide is based on using 64-bit Ubuntu 16.04. While not strictly required, it's just easier to be Debian based, as the Raspberry Pi Foundation has chosen Debian as their base distribution.  I'm using a straight out of the box Ubuntu 16.04 64-bit Desktop with very little customization.
+There are many distributions to choose from.  This guide is based on using 64-bit Ubuntu 16.04. While not strictly required, it's just easier to be Debian based, as the Raspberry Pi Foundation has chosen Debian as their base distribution.  I'm using a straight out of the box Ubuntu 16.04 64-bit Desktop with very little customization.
 
 I run XFCE4 for my desktop environment.  It's nice and simple, I've been using it for years and I've adapted to how it works.  I also use Windows a great deal, I find XFCE close enough that I'm fluent in either one and can switch easily between them.
 
