@@ -2,6 +2,7 @@
 
 Setting up a Raspberry Pi 3 for embedded linux or RTOS development isn't so hard after all. This is a guide to getting set up, starting from scratch.  Topics covered are presented sequentially, in the suggested order of completion.
 
+### Prerequisites
 * [[Assumptions|Assumptions]]
 * [[Linux Host|Linux Host]]
 * [[Default Environment Variables|Default Environment Variables]]
