@@ -3,3 +3,6 @@ Throughout this guide, some common directories and commands will be referred to 
     tee -a $HOME/.bashrc << EOF
     export RPDD=\$HOME/src/rpi/dev
     EOF
+    source $HOME/.bashrc
+
+Copy and paste the above command, and
