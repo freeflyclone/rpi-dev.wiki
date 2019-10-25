@@ -24,4 +24,5 @@ Previous sections used *CROSS_COMPILE=arm-linux-gnueabihf-* and *ARCH=arm* on *m
     export ARCH=arm
     export KERNEL=kernel7
     EOF
+    chmod +x $HOME/bin/cross
 
