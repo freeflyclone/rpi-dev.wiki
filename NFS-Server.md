@@ -3,6 +3,7 @@
 There's a great [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04) for setting up an NFS server written by [Melissa Anderson](https://www.digitalocean.com/community/users/melissaanderson) over at [DigitalOcean](https://www.digitalocean.com).  It's highly recommended! 
 
 Some useful bookmarks to that article:
+* [Step 1 - Download and Installing the Components](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-1-%E2%80%94-downloading-and-installing-the-components)
 * [Step 3 - Configuring the NFS exports on the host](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-3-%E2%80%94-configuring-the-nfs-exports-on-the-host-server)
 
 **Note on /etc/exports:**
