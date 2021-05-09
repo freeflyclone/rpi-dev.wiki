@@ -24,7 +24,7 @@ With the service installed, create a folder to match *server_args* in the above 
 
     sudo mkdir /tftpboot
     sudo chmod -R 777 /tftpboot
-    sudo chown -R nobody /tftpboot
+    sudo chown -R nobody:nogroup /tftpboot
 
 Restart the *xinetd* service:
 
