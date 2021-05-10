@@ -26,7 +26,7 @@ With the service installed, create a folder to match *server_args* in the above 
     sudo chmod -R 777 /tftpboot
     sudo chown -R nobody:nogroup /tftpboot
 
-This folder will be used by the NFS server for network-booting clients, if desired.  Next, restart the *xinetd* service:
+This folder will be used by the NFS server for file sharing and network-booting clients.  Next, restart the *xinetd* service:
 
     sudo /etc/init.d/xinetd restart
     
