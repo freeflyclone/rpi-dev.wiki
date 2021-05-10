@@ -5,7 +5,7 @@ There's a great [guide](https://www.digitalocean.com/community/tutorials/how-to-
 Some useful bookmarks to that article:
 * [Step 1 - Download and Installing the Components](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-1-%E2%80%94-downloading-and-installing-the-components)
 * [Step 3 - Configuring the NFS exports on the host](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-3-%E2%80%94-configuring-the-nfs-exports-on-the-host-server)
-*[Step 6 - Mounting the Directories on the Client](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-6-%E2%80%94-mounting-the-directories-on-the-client)
+* [Step 6 - Mounting the Directories on the Client](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-6-%E2%80%94-mounting-the-directories-on-the-client)
 
 **Note on /etc/exports:**
 
