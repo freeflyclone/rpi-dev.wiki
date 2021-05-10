@@ -2,7 +2,10 @@
 
 There's a great [guide](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04) for setting up an NFS server written by [Melissa Anderson](https://www.digitalocean.com/community/users/melissaanderson) over at [DigitalOcean](https://www.digitalocean.com).  It's highly recommended! 
 
-For the following procedures, it is assumed the the  _.local_
+For the following procedures, it is assumed the the  _.local_ top-level is funtional according to  [RFC 6762](https://datatracker.ietf.org/doc/html/rfc6762) in your environment.
+
+I'll be using "ubuntu" (host) and "rpi4-dev" (target) below. Change to suit your situation.
+
 Some useful bookmarks to that article:
 * [Step 1 - Download and Installing the Components](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-1-%E2%80%94-downloading-and-installing-the-components)
 
