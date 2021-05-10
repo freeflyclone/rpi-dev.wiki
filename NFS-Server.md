@@ -10,6 +10,10 @@ The [TFTP Server](https://github.com/freeflyclone/rpi-dev/wiki/TFTP-Server) inst
 * [Step 3 - Configuring the NFS exports on the host](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-3-%E2%80%94-configuring-the-nfs-exports-on-the-host-server)
 * [Step 6 - Mounting the Directories on the Client](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-16-04#step-6-%E2%80%94-mounting-the-directories-on-the-client)
 
+Use the following for mounting the NFS shares on a client:
+
+    sudo mount ubuntu.local:/tftpboot /mnt/nfs
+
 **Note on /etc/exports:**
 
 The *hostname* portion of the client side of an entry, if specified as an IP address range, needs to be of the form xxx.xxx.xxx.0/24 if you're intent is to allow all machines on your subnet to access the given entry.  Failure to do this will result in *mount.nfs: access denied by server while mounting* on the client attempting the mount.
